@@ -1,0 +1,39 @@
+module Garu
+  VERSION: String
+  ABI_VERSION: Integer
+  SCHEMA_VERSION: String
+  TOKENIZER_NAME: String
+  DEFAULT_MAX_ANALYZE_CHARS: Integer
+  DEFAULT_POS_FILTER: Array[String]
+
+  type token = Hash[String, untyped]
+  type analysis = Hash[String, untyped]
+
+  def self.native_version: () -> String
+  def self.embedded_model_bytes: () -> Integer
+  def self.capabilities: () -> Hash[String, untyped]
+  def self.segment: (String text, ?max_chars: Integer) -> Array[String]
+  def self.analyze: (String text, ?normalize_jamo: bool) -> analysis
+  def self.analyze_batch: (Array[String] texts, ?normalize_jamo: bool) -> Array[analysis]
+  def self.analyze_topn: (String text, ?Integer n, ?normalize_jamo: bool) -> Array[analysis]
+  def self.tokenize: (String text, ?pos_filter: Array[String]?, ?normalize_jamo: bool) -> Array[String]
+  def self.tokenize_batch: (Array[String] texts, ?pos_filter: Array[String]?, ?normalize_jamo: bool) -> Array[Array[String]]
+  def self.raw_tokenize: (String text, ?normalize_jamo: bool) -> Array[String]
+  def self.invoke: (String | Hash[untyped, untyped] request) -> Hash[String, untyped]
+  def self.invoke_json: (String request_json) -> String
+
+  class Analyzer
+    def self.new: (?normalize_jamo: bool) -> Analyzer
+    def self.default: (?normalize_jamo: bool) -> Analyzer
+    def self.from_bytes: (String bytes, ?normalize_jamo: bool) -> Analyzer
+    def self.from_file: (String path, ?normalize_jamo: bool) -> Analyzer
+
+    def normalize_jamo?: () -> bool
+    def analyze: (String text) -> analysis
+    def analyze_batch: (Array[String] texts) -> Array[analysis]
+    def analyze_topn: (String text, ?Integer n) -> Array[analysis]
+    def tokenize: (String text, ?pos_filter: Array[String]?) -> Array[String]
+    def tokenize_batch: (Array[String] texts, ?pos_filter: Array[String]?) -> Array[Array[String]]
+    def raw_tokenize: (String text) -> Array[String]
+  end
+end

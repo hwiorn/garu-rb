@@ -1,0 +1,3 @@
+[workspace]
+members = ["ext/garu_rb"]
+resolver = "2"
