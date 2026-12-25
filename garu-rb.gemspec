@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.summary = "Native Ruby bindings for the garu Korean morphological analyzer"
   spec.description = <<~DESC
     garu-rb exposes the garu-core Korean morphological analyzer to Ruby through
-    a native extension (built with magnus and rb_sys) with the base.gmdl
+    a native extension (built with magnus and rb_sys) with the codebook.gmdl
     dictionary model embedded directly in the compiled binary.
   DESC
   spec.homepage = "https://github.com/hwiorn/garu-rb"

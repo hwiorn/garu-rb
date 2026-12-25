@@ -130,8 +130,8 @@ dependencies = [
 
 [[package]]
 name = "garu-core"
-version = "0.9.7"
-source = "git+https://github.com/ongjin/garu?rev=c471c0310669e3b5b3ccd29f9c180f8865326b40#c471c0310669e3b5b3ccd29f9c180f8865326b40"
+version = "0.15.8"
+source = "git+https://github.com/ongjin/garu?rev=96fb774059ec560713e0d1502509e5dcae112cb3#96fb774059ec560713e0d1502509e5dcae112cb3"
 dependencies = [
  "brotli-decompressor",
  "fst",

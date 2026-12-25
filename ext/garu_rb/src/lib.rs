@@ -25,7 +25,7 @@ const TOKENIZER_NAME: &str = "garu-ko-v1";
 const DEFAULT_MAX_ANALYZE_CHARS: usize = 512;
 const DEFAULT_POS_FILTER: &[&str] = &["NNG", "NNP", "VA", "XR", "SL", "SH", "SN"];
 
-static EMBEDDED_MODEL_BYTES: &[u8] = include_bytes!("../assets/base.gmdl");
+static EMBEDDED_MODEL_BYTES: &[u8] = include_bytes!("../assets/codebook.gmdl");
 
 static SHARED_ANALYZER: OnceLock<Result<Arc<GaruCoreAnalyzer>, String>> = OnceLock::new();
 static SHARED_ANALYZER_JAMO: OnceLock<Result<Arc<GaruCoreAnalyzer>, String>> = OnceLock::new();

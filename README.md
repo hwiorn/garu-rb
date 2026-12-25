@@ -2,7 +2,7 @@
 
 Native Ruby bindings for the [garu-core](https://github.com/ongjin/garu) Korean morphological analyzer, built with `magnus` and `rb_sys`.
 
-The `base.gmdl` dictionary model is embedded directly in the compiled binary so no external model file or environment variable is required at runtime.
+The `codebook.gmdl` dictionary model (from `garu` v0.15.8) is embedded directly in the compiled binary so no external model file or environment variable is required at runtime.
 
 ## Installation
 

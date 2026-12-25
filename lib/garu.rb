@@ -6,7 +6,7 @@ require "garu/garu_rb"
 
 # Native Ruby bindings for the garu-core Korean morphological analyzer.
 #
-# The base.gmdl dictionary model is embedded directly in the native binary.
+# The codebook.gmdl dictionary model is embedded directly in the native binary.
 module Garu
   class Analyzer
     def self.new(normalize_jamo: false)
