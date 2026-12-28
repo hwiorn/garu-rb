@@ -141,7 +141,7 @@ dependencies = [
 
 [[package]]
 name = "garu_rb"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "garu-core",
  "magnus",
